@@ -1,0 +1,12 @@
+# Web framework — Vercel-hosted FastAPI app
+fastapi>=0.115.0
+# HTTP + (defensive) HTML stripping for RSS snippets
+requests>=2.31.0
+beautifulsoup4>=4.12.3
+# Gemini SDK
+google-genai>=1.30.0
+# Google service-account auth + Sheets (state ledger)
+google-auth>=2.38.0
+gspread>=6.1.4
+# Settings + .env loading
+pydantic-settings>=2.0.0
